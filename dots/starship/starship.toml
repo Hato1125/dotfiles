@@ -1,18 +1,29 @@
-format = "\\$$directory$git_branch$git_status"
+format = "$directory$git_branch$git_status\\$ "
 
 add_newline = false
 
 [directory]
 style = "fg:#ffffff"
-format = "[ $path ]($style)"
+format = "[$path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
 
 [git_branch]
 symbol = ""
 style = "fg:#ffffff"
-format = "[ $symbol $branch ]($style)"
+format = "[$symbol $branch ]($style)"
 
 [git_status]
 style = "fg:#ffffff"
-format = "[$all_status$ahead_behind ]($style)"
+format = "[$all_status$ahead_behind]($style)"
+conflicted = "=${count} "
+stashed = "\\$${count} "
+deleted = "✘${count} "
+renamed = "»${count} "
+modified = "!${count} "
+typechanged = "T${count} "
+staged = "+${count} "
+untracked = "?${count} "
+ahead = "⇡${count} "
+behind = "⇣${count} "
+diverged = "⇡${ahead_count}⇣${behind_count} "
