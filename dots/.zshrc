@@ -4,6 +4,7 @@ export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/starship.toml"
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias man='LANG=ja_JP.UTF-8 man'
 alias vi='nvim'
 
 autoload -Uz colors
