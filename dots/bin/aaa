@@ -1,6 +1,8 @@
 #!/bin/bash
 
-exec gamescope \
+exec env -u PROTON_USE_WAYLAND -u PROTON_ENABLE_WAYLAND -u LD_PRELOAD \
+  DISABLE_VK_LAYER_VALVE_steam_overlay_1=1 DISABLE_MANGOHUD=1 \
+  gamescope \
   -w 2880 \
   -h 1620 \
   -W 2880 \
@@ -12,5 +14,7 @@ exec gamescope \
   --hdr-enabled \
   --cursor-scale-height 1620 \
   --backend sdl \
-  --mangoapp \
-  -- "$@"
+  --expose-wayland \
+  -- env -u DISABLE_VK_LAYER_VALVE_steam_overlay_1 -u DISABLE_MANGOHUD \
+  LD_PRELOAD="$LD_PRELOAD" \
+  "$@"
