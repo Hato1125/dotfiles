@@ -1,5 +1,14 @@
 return {
   {
+    'https://github.com/Hato1125/milli',
+    name = 'milli',
+    lazy = false,
+    priority = 1000,
+    config = function()
+      vim.cmd.colorscheme('milli')
+    end
+  },
+  {
     'nvim-neo-tree/neo-tree.nvim',
     dependencies = {
       'nvim-lua/plenary.nvim',
@@ -104,22 +113,5 @@ return {
         end,
       })
     end
-  },
-  {
-    'kdheepak/lazygit.nvim',
-    lazy = true,
-    cmd = {
-      'LazyGit',
-      'LazyGitConfig',
-      'LazyGitCurrentFile',
-      'LazyGitFilter',
-      'LazyGitFilterCurrentFile',
-    },
-    dependencies = {
-      'nvim-lua/plenary.nvim',
-    },
-    keys = {
-      { '<leader>jk', '<cmd>LazyGit<cr>' }
-    }
   },
 }

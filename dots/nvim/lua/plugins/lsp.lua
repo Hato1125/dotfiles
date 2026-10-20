@@ -58,6 +58,9 @@ return {
       vim.lsp.config('gleam', { capabilities = capabilities })
       vim.lsp.enable('gleam')
 
+      vim.lsp.config('zls', { capabilities = capabilities })
+      vim.lsp.enable('zls')
+
       mason_lspconfig.setup {
         ensure_installed = {
           'lua_ls',

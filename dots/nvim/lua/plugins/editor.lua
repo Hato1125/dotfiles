@@ -15,6 +15,7 @@ return {
         'c',
         'cpp',
         'rust',
+        'zig',
         'gleam',
         'glsl',
         'cmake',
@@ -179,5 +180,24 @@ return {
       'BufNewFile',
     },
     opts = {}
+  },
+  {
+    dir = '~/Develop/den/xlate.nvim',
+    event = {
+      'BufReadPost',
+      'BufNewFile',
+    },
+    keys = {
+      { '<leader>t', '<cmd>XlateToggle<CR>' },
+    },
+    opts = {
+      backend = 'claude',
+      claude = {
+        model = 'haiku',
+      },
+      ollama = {
+        model = 'translategemma:4b',
+      },
+    },
   }
 }
