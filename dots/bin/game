@@ -1,14 +1,5 @@
 #!/bin/bash
 
-if [[ "$1" == "--" ]]; then
-  shift
-fi
-
-if [[ $# -eq 0 ]]; then
-  printf 'game: error: missing COMMAND\n' >&2
-  exit 1
-fi
-
 export DXVK_FRAME_PACE=low-latency
 export PROTON_USE_WAYLAND=1
 export PROTON_FSR4_UPGRADE=1
@@ -24,5 +15,5 @@ export PIPEWIRE_ALSA="{
   alsa.periods=2
 }"
 
-scxctl switch --sched lavd --mode gaming
+scxctl switch --sched lavd --mode gaming > /dev/null
 app2unit -- gamemoderun pw-jack "$@"

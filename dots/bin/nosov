@@ -1,0 +1,9 @@
+#!/bin/bash
+
+LD_PRELOAD=$(tr ':' '\n' <<< "$LD_PRELOAD" | grep -v gameoverlayrenderer | paste -sd:)
+export LD_PRELOAD
+unset ENABLE_VK_LAYER_VALVE_steam_overlay_1
+export DISABLE_VK_LAYER_VALVE_steam_overlay_1=1
+export DISABLE_WINE_WAYLAND_STEAM_OVERLAY_LAYER=1
+
+exec "$@"
