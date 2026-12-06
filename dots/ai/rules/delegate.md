@@ -10,14 +10,23 @@
 - 委譲先に `common.md` と作業に該当するルールの参照先を渡し、作業前に読ませる。書き込みの委譲はユーザー合意後に限る。
 - 同じ目的の調査・実装を重複して割り当てない。ただし、成果の検証や独立レビューは除く。
 
-## 段階とモデル
+## 段階
 
-|段階|対象|Claude Code|Codex CLI|effort|
-|---|---|---|---|---|
-|軽量|翻訳、要約、整形、単純検索、抽出、定型変換、コミット案|`haiku`|`gpt-5.6-luna`|`low`|
-|標準|探索、コード調査、テスト整理、仕様確定済みの独立実装、一次レビュー|`sonnet`|`gpt-5.6-terra`|`medium`|
-|最上位|設計、原因不明のバグ、複数ファイル変更、セキュリティ、最終レビュー|`opus` / `fable`|`gpt-6-astra`|`high` 以上|
+|段階|対象|effort|
+|---|---|---|
+|軽量|翻訳、要約、整形、単純検索、抽出、定型変換、コミット案|`low`|
+|標準|探索、コード調査、テスト整理、仕様確定済みの独立実装、一次レビュー|`medium`|
+|最上位|設計、原因不明のバグ、複数ファイル変更、セキュリティ、最終レビュー|`high` 以上|
 
+## モデル
+
+|ツール|軽量|標準|最上位|
+|---|---|---|---|
+|Claude Code|`claude-haiku-5-5`|`claude-sonnet-5-5`|`claude-opus-5-5` / `claude-fable-5-2`|
+|Codex CLI|`gpt-5.6-luna`|`gpt-5.6-terra`|`gpt-6-astra`|
+|Antigravity CLI|`gemini-4-hydrogen-low`|`gemini-4-neon-medium`|`gemini-4-carbon-high`|
+
+- Antigravity CLI は effort がモデルIDの末尾に含まれる。
 - 迷えば一段上を使う。
 
 ## 指示
