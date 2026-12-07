@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 export DXVK_FRAME_PACE=low-latency
 export PROTON_USE_WAYLAND=1

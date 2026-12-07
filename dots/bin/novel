@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 exec env -u PROTON_USE_WAYLAND -u PROTON_ENABLE_WAYLAND -u LD_PRELOAD \
   DISABLE_VK_LAYER_VALVE_steam_overlay_1=1 DISABLE_MANGOHUD=1 \

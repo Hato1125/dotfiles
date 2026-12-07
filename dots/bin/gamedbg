@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 export PROTON_LOG=+waylanddrv
 export WAYLAND_DEBUG=client
