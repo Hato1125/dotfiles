@@ -3,5 +3,5 @@
 exec "$@" \
   -popupwindow \
   -screen-fullscreen 0 \
-  -screen-width 2880 \
-  -screen-height 1620
+  -screen-width 2560 \
+  -screen-height 1440

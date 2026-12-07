@@ -1,0 +1,7 @@
+#!/bin/bash
+
+export PROTON_LOG=+waylanddrv
+export WAYLAND_DEBUG=client
+export VK_LOADER_DEBUG=error,warn
+
+exec "$@"
